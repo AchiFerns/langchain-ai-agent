@@ -1,0 +1,47 @@
+# ==========================================
+# 🛑 SECURITY (Never push API keys!)
+# ==========================================
+.env
+*.env
+.env.local
+
+# ==========================================
+# 📁 PROJECT DATA (Storage & Models)
+# ==========================================
+# Ignore uploaded files and vector databases
+data/uploads/*
+data/vector_db/*
+!data/uploads/.gitkeep    # Optional: keeps the empty folder structure
+!data/vector_db/.gitkeep  # Optional: keeps the empty folder structure
+
+# Ignore downloaded Hugging Face models
+models/
+.cache/
+
+# ==========================================
+# 🐍 PYTHON CORE
+# ==========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env_dir/
+new/
+
+# ==========================================
+# 🛠️ IDE & OS FILES
+# ==========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

@@ -1,0 +1,24 @@
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+pydantic-settings
+
+# LangChain Core & Community
+langchain
+langchain-community
+langchain-core
+
+# AI Model Integrations
+langchain-google-genai      # For Gemini Pro/Flash
+langchain-huggingface       # For local/HF embeddings
+langchain-openai            # Optional: if using other tools
+
+# Vector Store & Document Processing
+faiss-cpu                   # Lightweight local vector DB
+pypdf                       # PDF parsing logic
+sentence-transformers       # Required for HuggingFace embeddings
+
+# Utilities
+python-dotenv               # Environment variable management
+tavily-python               # For the search tool in tools.py
